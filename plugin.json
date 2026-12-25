@@ -1,0 +1,46 @@
+{
+  "name": "Priora Rattle",
+  "manufacturer": "CustomLab",
+  "version": "1.0.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "CD3V",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Priora",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Rattle"
+    },
+    {
+      "parameter": 2,
+      "label": "Window"
+    },
+    {
+      "parameter": 3,
+      "label": "Cabin"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Alarm KT"
+    },
+    {
+      "parameter": 5,
+      "label": "Mix"
+    },
+    {
+      "parameter": 0,
+      "label": "Volume"
+    }
+  ],
+  "file32": "VST/priora-rattle-arm32.so",
+  "file64": "VST/priora-rattle-arm64.so",
+  "description": "Plays your sound inside a worn-out Lada Priora: loose body rattle, buzzing window, cabin boom and a car alarm that chirps on hits.",
+  "author": "CustomLab",
+  "url": "",
+  "license": "MIT"
+}

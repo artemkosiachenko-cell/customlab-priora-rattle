@@ -1,0 +1,11 @@
+{
+  "kit": { "theme": "amber" },
+  "qlinkGroups": "columns",
+  "pages": [
+    { "name": "CAR", "controls": [
+      { "param": "Rattle",   "widget": "knob" }, { "param": "Alarm KT", "widget": "knob" }, "empty", "empty",
+      { "param": "Window",   "widget": "knob" }, { "param": "Mix",      "widget": "knob" }, "empty", "empty",
+      { "param": "Cabin",    "widget": "knob" }, { "param": "Volume",   "widget": "knob" }, "empty", "empty"
+    ] }
+  ]
+}
