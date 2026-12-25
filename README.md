@@ -26,8 +26,8 @@ Hand-written skin in `skins/` (copied verbatim by the build; `ui.json` is only t
 
 ## Status / honesty
 * Built with MPC Plugin SDK 1.1 for ARM32 and ARM64. `tools/validate.py` passed with 0 errors and 0 warnings.
-* `host_sim`: 19/19 checks passed at 32-frame blocks; 20/20 passed at 512-frame blocks with transport running. No NaN/Inf, clipping in the main render, denormals, or state-round-trip errors. Desktop CPU averaged about 0.25–0.31% per block; MPC load will be higher.
+* `host_sim`: 19/19 checks passed at 32-frame blocks; 20/20 passed at 512-frame blocks with transport running. No NaN/Inf, clipping in the main render, denormals, or state-round-trip errors. Desktop CPU averaged about 0.63% (32-frame run) and 0.77% (512-frame run); MPC load will be higher.
 * The plugin notifies the VST host when the animation frame changes; the simulator saw these callbacks. Only the physical MPC can confirm whether that firmware redraws the film strip in real time.
 * Memory: the skin's film strips decode to roughly 58 MB of pixels (car 17 MB, mechanic 18 MB, knobs 10 MB, background 3 MB).
 * Images: the car and garage artwork are owned by the project author.
-* Licence of the code: MIT. No third-party DSP.
+* Licence: MIT for the source code and all artwork in this repository. No third-party DSP.
